@@ -1,6 +1,6 @@
 # QuickCube Launcher
 
-A native launcher for **Minecraft: Java Edition** on Linux.
+A native launcher for **Minecraft: Java Edition** on Linux and Windows.
 
 Features include login via **Microsoft** and **Ely.by**, support for multiple **offline accounts**, mod installation
 from **Modrinth**, support for **Fabric**, **Quilt**, **Forge**, and **NeoForge**, as well as
